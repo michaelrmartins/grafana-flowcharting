@@ -3,7 +3,7 @@
   "name": "FlowCharting",
   "id": "agenty-flowcharting-panel",
   "info": {
-    "description": "Flowcharting is a Grafana plugin. Use it to display complexe diagrams using the online graphing library draw.io like a vsio",
+    "description": "Display complex diagrams using draw.io. Supports dynamic coloring, tooltips, links, and animations based on metric data.",
     "author": {
       "name": "Arnaud GENTY",
       "url": "https://github.com/algenty/grafana-flowcharting"
@@ -30,23 +30,19 @@
         "url": "https://algenty.github.io/flowcharting-repository/"
       },
       {
-        "name": "Demonstration",
-        "url": "https://play.grafana.org/d/Unu5JcjWk/flowcharting-index?orgId=1"
-      },
-      {
         "name": "Apache License",
         "url": "https://github.com/algenty/grafana-flowcharting/blob/master/LICENSE"
       }
     ],
-    "version": "1.0.0d",
-    "updated": "2022-04-24",
+    "version": "2.0.0",
+    "updated": "%TODAY%",
     "logos": {
       "small": "img/agenty-flowcharting.svg",
       "large": "img/agenty-flowcharting.svg"
     }
   },
   "dependencies": {
-    "grafanaVersion": "7.x.x",
+    "grafanaDependency": ">=10.0.0",
     "plugins": []
   }
 }
